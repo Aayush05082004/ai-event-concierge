@@ -1,0 +1,5 @@
+{
+  "name": "AI Event Concierge Platform",
+  "description": "An AI-powered event planning platform that suggests venues and estimates costs based on natural language prompts using Gemini AI.",
+  "requestFramePermissions": []
+}
